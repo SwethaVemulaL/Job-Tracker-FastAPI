@@ -1,0 +1,23 @@
+# environment variables
+.env
+.env.docker
+
+#virtual env
+
+venv/
+.venv/
+FastEnv/
+
+#python cache
+
+__pycache__/
+*.pyc 
+
+#testing files
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+#log files
+*.log
